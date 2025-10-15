@@ -12,9 +12,9 @@ db.prepare(`
     `).run();
 
 
-db.prepare(`
+/*db.prepare(`
     Insert into users (first_name, last_name, email) values ('John', 'Doe', 'iKd6W@example.com')
-    `).run();
+    `).run();*/
 
 
 
@@ -28,3 +28,4 @@ export const deleteUser = (id) => db.prepare(`DELETE FROM users WHERE id = ?`, i
 
 
 export default db;
+
